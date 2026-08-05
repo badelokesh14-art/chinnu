@@ -1,0 +1,6 @@
+{
+  "name": "Smart Task & Focus Assistant",
+  "description": "An AI-powered smart task and focus assistant built with Streamlit, SQLite, and Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
